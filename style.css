@@ -1,0 +1,162 @@
+/* Edward Mills portfolio - work in progress
+   Minimal monochrome base matching the logo. Expand later. */
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f2ed; /* off-white, matches logo background */
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+header { text-align: center; padding: 24px 16px 8px; }
+
+header img.logo { width: 220px; max-width: 60%; height: auto; }
+
+nav {
+    text-align: center;
+    padding: 12px 16px;
+    border-top: 2px solid #1a1a1a;
+    border-bottom: 2px solid #1a1a1a;
+    margin: 12px 0 24px;
+}
+
+nav a {
+    color: #1a1a1a;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+nav a:hover, nav a.active { text-decoration: underline; }
+
+main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+
+h1, h2, h3 { line-height: 1.25; }
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.project-card { border: 2px solid #1a1a1a; padding: 16px; background: #fff; }
+
+.project-card h3 { margin-top: 0; }
+
+.project-card a.view-link { display: inline-block; margin-top: 8px; color: #1a1a1a; font-weight: bold; }
+
+.tags { margin: 8px 0; }
+
+.tag {
+    display: inline-block;
+    border: 1px solid #1a1a1a;
+    padding: 2px 8px;
+    margin: 2px 4px 2px 0;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: #f4f2ed;
+}
+
+.wip {
+    border: 2px dashed #1a1a1a;
+    padding: 12px 16px;
+    margin: 24px 0;
+    background: #fff;
+    font-size: 14px;
+}
+
+.pager {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 2px solid #1a1a1a;
+}
+
+.pager a { color: #1a1a1a; font-weight: bold; text-decoration: none; }
+.pager a:hover { text-decoration: underline; }
+
+footer {
+    text-align: center;
+    padding: 24px 16px;
+    border-top: 2px solid #1a1a1a;
+    font-size: 14px;
+}
+
+/* Additions for full site structure */
+
+.hero { text-align: center; padding: 8px 16px 0; }
+.hero h1 { margin-bottom: 4px; }
+.hero .title { font-size: 18px; letter-spacing: 2px; text-transform: uppercase; margin-top: 0; }
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.skill-group { border: 2px solid #1a1a1a; background: #fff; padding: 12px 16px; }
+.skill-group h3 { margin: 0 0 8px; }
+.skill-group ul { margin: 0; padding-left: 20px; }
+
+.attribution { font-size: 13px; color: #444; font-style: italic; }
+
+.objective-list { padding-left: 20px; }
+.objective-list li { margin-bottom: 6px; }
+
+.sip-logo { display: block; margin: 16px auto; width: 260px; max-width: 70%; height: auto; border: 2px solid #1a1a1a; background: #fff; }
+
+.img-placeholder {
+    border: 2px dashed #1a1a1a;
+    background: #fff;
+    padding: 40px 16px;
+    text-align: center;
+    font-size: 14px;
+    color: #444;
+    margin: 12px 0;
+}
+
+.contact-block { border: 2px solid #1a1a1a; background: #fff; padding: 16px; margin: 16px 0; }
+.contact-block a { color: #1a1a1a; font-weight: bold; }
+
+.social-links { margin-top: 8px; }
+.social-links a { color: #1a1a1a; font-weight: bold; margin: 0 8px; }
+
+/* Screenshot galleries */
+.shot-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px;
+    margin: 16px 0;
+}
+.shot-gallery figure { margin: 0; border: 2px solid #1a1a1a; background: #fff; }
+.shot-gallery img { width: 100%; height: auto; display: block; }
+.shot-gallery figcaption { padding: 8px 12px; font-size: 13px; color: #444; border-top: 1px solid #ddd; }
+
+.full-shot { border: 2px solid #1a1a1a; background: #fff; margin: 16px 0; }
+.full-shot img { width: 100%; height: auto; display: block; }
+.full-shot figcaption { padding: 8px 12px; font-size: 13px; color: #444; border-top: 1px solid #ddd; margin: 0; }
+figure.full-shot { margin-left: 0; margin-right: 0; }
+
+/* Objective coverage note on boards */
+.coverage {
+    border: 2px solid #1a1a1a;
+    background: #fff;
+    padding: 16px;
+    margin: 16px 0 24px;
+}
+.coverage h3 { margin-top: 0; }
+.coverage table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.coverage th, .coverage td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; vertical-align: top; }
+.coverage th { background: #f4f2ed; }
+.count-ok { font-weight: bold; }
+.count-thin { font-weight: bold; font-style: italic; }

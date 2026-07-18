@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow | Edward Mills</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img class="logo" src="images/logo.png" alt="Edward Mills logo: name set between a gear, wrenches, and a drafting compass"></a>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="boards.html">Boards</a>
+        <a href="sip.html">SIP: CodeClarifAI</a>
+    </nav>
+
+    <main>
+        <h1>FocusFlow</h1>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Hooks</span></div>
+        <p>FocusFlow is a productivity web app that combines a Pomodoro-style focus timer, a task manager, and a session analytics dashboard, so a user can plan work, stay focused, and track productivity trends in one place.</p>
+        <p>It exists as two implementations. The first is a lightweight vanilla JavaScript version using localStorage for persistence. The second is a more advanced React version built with hooks (useState, useEffect, useRef, useCallback, useMemo), a persistent storage layer, custom theming, animations, and thorough JSDoc documentation organized around three developer roles. Building the same app twice, in two different environments, demonstrates the tradeoffs between a minimal approach and a component-driven one.</p>
+
+        <h2>Two implementations</h2>
+        <p><strong>Vanilla JavaScript:</strong> a single app.js with direct DOM manipulation, localStorage persistence, and tab-based navigation. Small, dependency-free, and easy to read.</p>
+        <p><strong>React:</strong> a component built on hooks with a persistent storage API, memoized analytics, animated transitions, and JSDoc throughout. More structured and scalable, showing the same features expressed in a modern framework.</p>
+        <h2>Highlights</h2>
+        <ul>
+            <li>Pomodoro timer with focus and break modes</li>
+            <li>Task manager with add, select, and delete</li>
+            <li>Analytics dashboard computing totals from session data</li>
+            <li>Same app delivered in two environments (vanilla JS and React)</li>
+        </ul>
+        <h2>Screenshots</h2>
+        <p>The vanilla JavaScript implementation running with the polished dark theme:</p>
+        <div class="shot-gallery">
+            <figure><img src="images/ff-timer.png" alt="FocusFlow focus timer showing 25:00"><figcaption>Focus timer</figcaption></figure>
+            <figure><img src="images/ff-tasks.png" alt="FocusFlow task list with several tasks"><figcaption>Task manager</figcaption></figure>
+            <figure><img src="images/ff-analytics.png" alt="FocusFlow analytics showing totals"><figcaption>Analytics dashboard</figcaption></figure>
+        </div>
+
+        <div class="pager">
+            <a href="csc263-java.html">&laquo; CSC263: Java Programming II</a>
+            <a href="csc382-graphs.html">CSC382 Graph Algorithms &raquo;</a>
+        </div>
+    </main>
+
+    <footer>
+        Edward Mills | University of Advancing Technology, Tempe, AZ
+    </footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSC263 Java Programming II | Edward Mills</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img class="logo" src="images/logo.png" alt="Edward Mills logo: name set between a gear, wrenches, and a drafting compass"></a>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="boards.html">Boards</a>
+        <a href="sip.html">SIP: CodeClarifAI</a>
+    </nav>
+
+    <main>
+        <h1>CSC263: Java Programming II</h1>
+        <div class="tags"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">OOP</span><span class="tag">Data Structures</span><span class="tag">Generics</span><span class="tag">Multithreading</span></div>
+        <p>Java Programming II coursework centered on two substantial pieces: an object-oriented role-playing game and a from-scratch implementation of the Java Collections Framework. Together they cover all four pillars of object-oriented programming and the hands-on implementation of core data structures.</p>
+
+        <h2>Part 1: Object-Oriented RPG</h2>
+        <p>A Java Swing role-playing game built around a clean inheritance hierarchy. An abstract <strong>Player</strong> base class is extended by <strong>Warrior</strong> and <strong>Mage</strong>, and an abstract <strong>Enemy</strong> base class is extended by <strong>Wolf</strong> and <strong>Goblin</strong>. The game adds save and load functionality using file I/O with instanceof pattern matching, and a Swing GUI front end for menus, character selection, and combat controls.</p>
+        <p>The game demonstrates all four OOP pillars in one project:</p>
+        <ul>
+            <li><strong>Inheritance:</strong> Warrior and Mage extend Player; Wolf and Goblin extend Enemy, calling super() constructors</li>
+            <li><strong>Encapsulation:</strong> private fields such as health, mana, and strength exposed only through getters and setters</li>
+            <li><strong>Polymorphism:</strong> a Player reference runs Warrior or Mage behavior; abstract attack() and specialAbility() are overridden per subclass</li>
+            <li><strong>Abstraction:</strong> Player and Enemy are abstract base classes with abstract methods subclasses must implement</li>
+        </ul>
+        <h2>Gameplay</h2>
+        <div class="shot-gallery">
+            <figure><img src="images/game-play1.png" alt="Starting an adventure as a Warrior with full health"><figcaption>Starting the adventure: a named Warrior at full health</figcaption></figure>
+            <figure><img src="images/game-play2.png" alt="A Goblin encounter with the player blocking its attack"><figcaption>A wild Goblin appears: attacking and blocking</figcaption></figure>
+            <figure><img src="images/game-play3.png" alt="Combat log ending in victory over the Goblin"><figcaption>The full fight, ending in victory</figcaption></figure>
+        </div>
+
+        <h2>Part 2: Java Collections Framework from scratch</h2>
+        <p>A from-scratch implementation of the core data structures behind the Java Collections Framework, each written generically and tested:</p>
+        <ul>
+            <li><strong>Generic LinkedList</strong> with head and tail nodes and O(1) append</li>
+            <li><strong>Generic ArrayList</strong> with automatic resizing</li>
+            <li><strong>Stack and Queue</strong> built on top of the LinkedList</li>
+            <li><strong>Chaining HashTable</strong> that resolves collisions with buckets of linked lists</li>
+        </ul>
+        <p>Building these by hand, rather than calling the built-in classes, demonstrates describing, implementing, and analyzing data structure techniques directly.</p>
+        <figure class="full-shot">
+            <img src="images/jcf-output.png" alt="Test output from the hand-built LinkedList, ArrayList, Stack, Queue, and HashTable">
+            <figcaption>Test output: all five hand-built structures passing their add, remove, and lookup tests.</figcaption>
+        </figure>
+
+        <div class="pager">
+            <a href="car-inventory.html">&laquo; Car Inventory Management System</a>
+            <a href="focusflow.html">FocusFlow &raquo;</a>
+        </div>
+    </main>
+
+    <footer>
+        Edward Mills | University of Advancing Technology, Tempe, AZ
+    </footer>
+</body>
+</html>
